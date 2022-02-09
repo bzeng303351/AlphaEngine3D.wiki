@@ -3,8 +3,13 @@
 * Cons: integer might have precision problems with division and square root calculation. Also, with multiplication, the result could be too large and cause overflow problem.
 
 Design parameters:
+
 Atomic size: 0.1 mm
+
 Max range: +- 2 m, so there won't be overflow problem in multiplication.
+
 Grid size: adjustable, multiple of atomic size.
+
 Screen size: use real size, don't normalize to 1.0.
+
 Screen resolution: 0.1 mm, same as atomic size. This is also close to the real pixel size.
