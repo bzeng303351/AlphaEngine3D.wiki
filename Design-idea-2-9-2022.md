@@ -8,7 +8,7 @@ Atomic size: 0.1 mm
 
 Max range: +- 2 m, so there won't be overflow problem in multiplication.
 
-Grid size: adjustable, multiple of atomic size.
+Grid size: adjustable, multiple of atomic size. This is used to build the objects in the world.
 
 Screen size: use real size, don't normalize to 1.0.
 
